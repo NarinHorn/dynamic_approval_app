@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: dynamic_approval_app
+  r2dbc:
+    url: r2dbc:mariadb://localhost:3306/approval_db
+    username: approval_user
+    password: approval_pass
+
+logging:
+  level:
+    org.springframework.r2dbc: DEBUG
+
+server:
+  port: 8081
